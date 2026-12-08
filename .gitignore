@@ -1,0 +1,9 @@
+.gradle/
+.gradle-user/
+.build-tools/
+.idea/
+*.iml
+local.properties
+**/build/
+*.apk
+/Календарь.docx
